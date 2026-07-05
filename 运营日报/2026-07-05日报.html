@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>2026-07-05 运营日报</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Microsoft YaHei", "SimHei", sans-serif; background: #f5f5f5; padding: 20px; color: #222; }
+.container { max-width: 800px; margin: 0 auto; background: #fff; padding: 30px 35px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+h1 { font-size: 22px; text-align: center; color: #1a1a2e; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid #e8a87c; }
+.conclusion { background: #fef6f0; border-left: 4px solid #e8a87c; padding: 14px 18px; margin-bottom: 24px; border-radius: 4px; }
+.conclusion p { font-size: 15px; line-height: 1.7; }
+.section-title { font-size: 17px; font-weight: bold; color: #1a1a2e; margin: 24px 0 12px 0; padding-left: 10px; border-left: 3px solid #e8a87c; }
+.summary-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.summary-card { flex: 1; min-width: 130px; background: #fafafa; border: 1px solid #eee; border-radius: 6px; padding: 12px 14px; text-align: center; }
+.summary-card .label { font-size: 12px; color: #888; margin-bottom: 4px; }
+.summary-card .value { font-size: 20px; font-weight: bold; color: #1a1a2e; }
+.summary-card .value.green { color: #27ae60; }
+.summary-card .value.red { color: #e74c3c; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 13px; }
+th { background: #1a1a2e; color: #fff; padding: 8px 10px; text-align: center; font-weight: normal; }
+td { padding: 7px 10px; border-bottom: 1px solid #eee; text-align: center; }
+tr:nth-child(even) td { background: #fafafa; }
+.hot { color: #27ae60; font-weight: bold; }
+.slow { color: #e74c3c; }
+.warn { color: #e67e22; }
+.suggestion-item { background: #f0f9ff; border-left: 3px solid #3498db; padding: 10px 14px; margin: 8px 0; border-radius: 3px; font-size: 14px; line-height: 1.6; }
+.tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 10px; margin-left: 4px; }
+.tag.green { background: #e8f8f0; color: #27ae60; }
+.tag.red { background: #fde8e8; color: #e74c3c; }
+.tag.orange { background: #fef3e2; color: #e67e22; }
+.footer { text-align: center; font-size: 11px; color: #aaa; margin-top: 24px; padding-top: 12px; border-top: 1px solid #eee; }
+@media (max-width: 600px) {
+  .container { padding: 15px; }
+  .summary-card { min-width: 100px; }
+  table { font-size: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>2026-07-05 运营日报</h1>
+
+  <!-- 一、核心结论 -->
+  <div class="section-title">结论</div>
+  <div class="conclusion">
+    <p>今日营收 ¥12,865.50，环比 +14.6%，整体经营稳中向好。毛利率 70%，毛利水平不错，利润空间健康。热销前两名（招牌珍珠奶茶、芋泥波波奶茶）占总销售额 71%，爆款集中度高，需关注原料备货。本月已完成目标的 4.3%</p>
+  </div>
+
+  <!-- 二、总数据 -->
+  <div class="section-title">总数据</div>
+  <div class="summary-grid">
+    <div class="summary-card">
+      <div class="label">总销售额</div>
+      <div class="value green">¥12,865.50</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">总成本</div>
+      <div class="value red">¥3,859.65</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">总利润</div>
+      <div class="value green">¥9,005.85</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">总销量</div>
+      <div class="value">428 杯</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">订单数</div>
+      <div class="value">428 单</div>
+    </div>
+  </div>
+
+  <!-- 三、核心指标概览 -->
+  <div class="section-title">核心指标概览</div>
+  <table>
+    <tr><th>指标</th><th>当日</th><th>昨日</th><th>环比</th><th>备注</th></tr>
+    
+    <tr>
+      <td>当日营收</td>
+      <td>¥12,865.5</td>
+      <td>¥11,230.0</td>
+      <td>+14.6%</td>
+      <td></td>
+    </tr>
+    
+    <tr>
+      <td>订单总量</td>
+      <td>428.0</td>
+      <td>386.0</td>
+      <td>+10.9%</td>
+      <td></td>
+    </tr>
+    
+    <tr>
+      <td>客单价</td>
+      <td>30.1</td>
+      <td>29.1</td>
+      <td>+3.3%</td>
+      <td><span class="tag orange">达标</span></td>
+    </tr>
+    
+    <tr>
+      <td>会员消费占比</td>
+      <td>62.4%</td>
+      <td>59.8%</td>
+      <td>+2.5%</td>
+      <td><span class="tag orange">接近达标</span></td>
+    </tr>
+    
+    <tr>
+      <td>毛利率</td>
+      <td>70.0%</td>
+      <td>69.2%</td>
+      <td>+0.8%</td>
+      <td><span class="tag orange">接近达标</span></td>
+    </tr>
+    
+    <tr>
+      <td>复购率</td>
+      <td>38.6%</td>
+      <td>37.0%</td>
+      <td>+1.7%</td>
+      <td><span class="tag orange">接近达标</span></td>
+    </tr>
+    
+    <tr>
+      <td>平均等待时长</td>
+      <td>8.2</td>
+      <td>9.5</td>
+      <td>-13.7%</td>
+      <td><span class="tag orange">接近达标</span></td>
+    </tr>
+    
+  </table>
+
+  <!-- 四、时段销售分析 -->
+  <div class="section-title">时段销售分析</div>
+  <table>
+    <tr><th>时段</th><th>订单量</th><th>销售额</th><th>占比</th><th>标识</th></tr>
+    
+    <tr>
+      <td>早高峰 7:00-10:00</td>
+      <td>86</td>
+      <td>¥2,580</td>
+      <td>20.1%</td>
+      <td><span class="tag green">早高峰</span></td>
+    </tr>
+    
+    <tr>
+      <td>午高峰 11:00-14:00</td>
+      <td>152</td>
+      <td>¥4,560</td>
+      <td>35.4%</td>
+      <td><span class="tag green">午高峰</span></td>
+    </tr>
+    
+    <tr>
+      <td>下午时段 14:00-17:00</td>
+      <td>68</td>
+      <td>¥2,040</td>
+      <td>15.9%</td>
+      <td>平峰</td>
+    </tr>
+    
+    <tr>
+      <td>晚高峰 17:00-20:00</td>
+      <td>98</td>
+      <td>¥2,940</td>
+      <td>22.9%</td>
+      <td><span class="tag green">晚高峰</span></td>
+    </tr>
+    
+    <tr>
+      <td>夜间时段 20:00-22:00</td>
+      <td>24</td>
+      <td>¥746</td>
+      <td>5.8%</td>
+      <td>低峰</td>
+    </tr>
+    
+  </table>
+
+  <!-- 五、热销与滞销商品 -->
+  <div class="section-title">热销与滞销商品</div>
+  <table>
+    <tr><th>排名</th><th>商品</th><th>销量</th><th>销售额</th><th>毛利率</th></tr>
+    
+    <tr>
+      <td>1</td>
+      <td>招牌珍珠奶茶</td>
+      <td>126</td>
+      <td>¥3,780.0</td>
+      <td>72%</td>
+    </tr>
+    
+    <tr>
+      <td>2</td>
+      <td>芋泥波波奶茶</td>
+      <td>98</td>
+      <td>¥3,430.0</td>
+      <td>70%</td>
+    </tr>
+    
+    <tr>
+      <td>3</td>
+      <td>杨枝甘露</td>
+      <td>56</td>
+      <td>¥1,960.0</td>
+      <td>68%</td>
+    </tr>
+    
+    <tr>
+      <td>4</td>
+      <td>芝士奶盖绿茶</td>
+      <td>42</td>
+      <td>¥1,260.0</td>
+      <td>75%</td>
+    </tr>
+    
+    <tr>
+      <td>5</td>
+      <td>生椰拿铁</td>
+      <td>35</td>
+      <td>¥1,050.0</td>
+      <td>73%</td>
+    </tr>
+    
+    <tr>
+      <td>6</td>
+      <td>多肉葡萄</td>
+      <td>28</td>
+      <td>¥980.0</td>
+      <td>69%</td>
+    </tr>
+    
+    <tr>
+      <td>7</td>
+      <td>蜜桃乌龙</td>
+      <td>18</td>
+      <td>¥540.0</td>
+      <td>74%</td>
+    </tr>
+    
+    <tr>
+      <td>8</td>
+      <td>焦糖奶茶</td>
+      <td>12</td>
+      <td>¥300.0</td>
+      <td>71%</td>
+    </tr>
+    
+    <tr>
+      <td>9</td>
+      <td>薄荷柠檬茶</td>
+      <td>8</td>
+      <td>¥160.0</td>
+      <td>76%</td>
+    </tr>
+    
+    <tr>
+      <td>10</td>
+      <td>红豆奶茶</td>
+      <td>5</td>
+      <td>¥105.5</td>
+      <td>70%</td>
+    </tr>
+    
+  </table>
+
+  <!-- 六、库存状态 -->
+  <div class="section-title">库存状态</div>
+  
+  <p style="color: #27ae60; font-size: 14px; margin-bottom: 16px;">所有原料库存均正常，暂无预警。</p>
+  
+
+  <!-- 七、营销活动效果 -->
+  <div class="section-title">营销活动效果</div>
+  <table>
+    <tr><th>活动</th><th>引流人数</th><th>转化订单</th><th>转化金额</th><th>成本</th><th>ROI</th></tr>
+    
+    <tr>
+      <td>大众点评团购</td>
+      <td>120</td>
+      <td>36</td>
+      <td>¥1080.0</td>
+      <td>¥200.0</td>
+      <td>5.4</td>
+    </tr>
+    
+    <tr>
+      <td>抖音直播券</td>
+      <td>180</td>
+      <td>52</td>
+      <td>¥1560.0</td>
+      <td>¥300.0</td>
+      <td>5.2</td>
+    </tr>
+    
+    <tr>
+      <td>到店满减</td>
+      <td>95</td>
+      <td>28</td>
+      <td>¥840.0</td>
+      <td>¥150.0</td>
+      <td>5.6</td>
+    </tr>
+    
+    <tr>
+      <td>会员专属折扣</td>
+      <td>65</td>
+      <td>42</td>
+      <td>¥1260.0</td>
+      <td>¥100.0</td>
+      <td>12.6</td>
+    </tr>
+    
+  </table>
+
+  <!-- 八、明日行动建议 -->
+  <div class="section-title">明日行动建议</div>
+  
+  <div class="suggestion-item">1. 外卖订单占 27%，占比偏高。外卖毛利率通常比堂食低，注意平台抽佣对利润的影响。建议对比外卖和堂食的利润差距。</div>
+  
+  <div class="suggestion-item">2. 招牌珍珠奶茶、芋泥波波奶茶 销量高（日均 224 杯），建议提前备足原料，避免高峰期断货影响营收。</div>
+  
+  <div class="suggestion-item">3. 会员消费占比 62%，低于目标 65%。建议加大会员充值或积分活动，把散客转化为会员，提高复购率。</div>
+  
+
+  <div class="footer">自动生成 | 2026-07-05</div>
+</div>
+</body>
+</html>
